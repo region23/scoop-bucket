@@ -7,7 +7,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/region23/tape/releases/download/v0.1.2/Tape-0.1.2-windows-x64.zip",
-            "hash": "18314c6788b23c11dedb2ebb9e7a3ca536f41852c51a1ae54e5a0fa096171b03"
+            "hash": "49bd41de95e26a42bc071ea7ae66e12f7b45066568b38c6e2ba67cee19fdd4de"
         }
     },
     "shortcuts": [["Tape.exe", "Tape"]],
